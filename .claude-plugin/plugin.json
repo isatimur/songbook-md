@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "songbook-md",
+  "displayName": "Songbook",
+  "version": "0.1.0",
+  "description": "Paste your lyrics and chords, get clean chord sheets and a songbook you can play from. ChordPro in; one-page chord sheets, a numbered songbook with an index, and a phone view with transpose and auto-scroll out. Five themes. Install: /plugin marketplace add isatimur/songbook-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/songbook-md/",
+  "repository": "https://github.com/isatimur/songbook-md",
+  "license": "MIT",
+  "keywords": ["chordpro", "chords", "lyrics", "songbook", "guitar", "ukulele", "transpose", "print", "agent-skill", "claude-code", "claude-skill"]
+}

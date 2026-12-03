@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Songbook · Paste your lyrics and chords, get clean chord sheets and a songbook you can play from.</title>
+<meta name="description" content="Paste your lyrics and chords, get clean chord sheets and a songbook you can play from. An open-source agent skill and zero-dependency Node CLI for ChordPro songs.">
+<link rel="canonical" href="https://isatimur.github.io/songbook-md/">
+<meta name="theme-color" content="#0f1f19">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Songbook">
+<meta property="og:description" content="Paste your lyrics and chords, get clean chord sheets and a songbook you can play from.">
+<meta property="og:url" content="https://isatimur.github.io/songbook-md/">
+<meta property="og:image" content="https://isatimur.github.io/songbook-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Songbook: chord sheets in five looks, from ChordPro text. Paste your lyrics and chords, get clean chord sheets and a songbook you can play from.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&amp;family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="songbook-md home"><span class="mark" aria-hidden="true"></span>songbook-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/songbook-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Songbook · an open-source agent skill</p>
+        <h1 class="chorded">
+          <span class="c"><b aria-hidden="true">G</b>Paste</span> your lyrics and
+          <span class="c"><b aria-hidden="true">D/F#</b>chords.</span>
+          Get a <span class="c"><b aria-hidden="true">Em7</b>songbook</span> you can
+          <span class="c"><b aria-hidden="true">Cadd9</b>play</span> from.
+        </h1>
+        <p class="lede">Give your coding agent a song in ChordPro, or just paste the words with chords in brackets. It checks the song, shows it in three looks, and renders a one-page chord sheet, a whole songbook, or a phone view with transpose buttons.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="examples/porch-songbook-campfire.html">Open a sample songbook</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/songbook-md</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="sheet sheet-back" href="examples/blue-tram-realbook.html"><img src="shots/hero-realbook.jpg" width="993" height="1404" alt="Blue Tram After Midnight in the realbook theme: a hand-lettered jazz chart with chord diagrams, boxed section letters and bar lines"></a>
+        <a class="sheet sheet-front" href="examples/harbour-lights-campfire.html"><img src="shots/sheet-campfire.jpg" width="993" height="1404" alt="Harbour Lights at Evening in the campfire theme: hand-written lyrics on a dot grid with red chords above the words and guitar diagrams"></a>
+        <a class="phone" href="examples/porch-songbook-web-worship.html"><img src="shots/web-worship.jpg" width="780" height="1560" alt="The phone view in the worship theme: white lyrics and blue chords on a dark screen, with scroll and text size buttons at the bottom"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pitch" aria-labelledby="pitch-title">
+    <div class="wrap">
+      <h2 id="pitch-title" class="pitch-line">One song file in. A sheet that fits one page, a songbook with page numbers and an index, and a phone view you can play from, out.</h2>
+      <ul class="facts">
+        <li><b>Chords on the right syllable.</b> Each chord sits over the letter it belongs to, in any font, even in the middle of a word.</li>
+        <li><b>Any key, spelled right.</b> Move a song to any of the 12 keys. Bb stays Bb, not A#, and D/F# becomes F/A.</li>
+        <li><b>Capo and Nashville numbers.</b> Play in E with a capo on 2, or read the song as 1, 4, 5 and 6m.</li>
+        <li><b>Guitar and ukulele diagrams.</b> Common shapes from a built-in table. A rare chord gets a plain “no diagram” box, never a guess.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3><span class="num">1</span> Paste the song</h3>
+          <p>Words with chords in square brackets, in the ChordPro format most chord sites use. The agent asks for the title and key if they are missing.</p>
+<pre class="snippet" aria-label="A ChordPro sample"><code>{title: Amazing Grace}
+{key: G}
+A[G]mazing grace, how [G7]sweet
+the [C]sound</code></pre>
+        </li>
+        <li>
+          <h3><span class="num">2</span> Pick a look</h3>
+          <p>The skill renders your song in three themes side by side. You pick one. Want it in D, or with a capo? Say so.</p>
+<pre class="snippet"><code>preview song.cho
+render song.cho --key D</code></pre>
+        </li>
+        <li>
+          <h3><span class="num">3</span> Print it or play it</h3>
+          <p>Open the HTML and print it on A4 or US Letter. Or open the phone view on the music stand and let it scroll.</p>
+<pre class="snippet"><code>render porch-songbook.json
+web song.cho</code></pre>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes, five ways to read a song</h2>
+      <p class="section-lede">The same song, Harbour Lights at Evening, in every theme. Each one has its own type, its own chord style and its own songbook cover.</p>
+      <ul class="gallery">
+        <li><a href="examples/harbour-lights-campfire.html"><img src="shots/sheet-campfire.jpg" width="993" height="1404" loading="lazy" alt="Campfire theme: a marker title on a yellow highlight, felt-tip lyrics and red-pen chords on a dot grid"></a><h3>campfire</h3><p>A notebook passed round the fire. Marker title, felt-tip lyrics, red-pen chords.</p></li>
+        <li><a href="examples/harbour-lights-realbook.html"><img src="shots/sheet-realbook.jpg" width="993" height="1404" loading="lazy" alt="Realbook theme: a hand-lettered jazz chart with a staff under the title and boxed section marks"></a><h3>realbook</h3><p>A hand-copied jazz chart. Jazz chord symbols, typewriter lyrics, bar lines.</p></li>
+        <li><a href="examples/harbour-lights-worship.html"><img src="shots/sheet-worship.jpg" width="993" height="1404" loading="lazy" alt="Worship theme: large clear lyrics, blue chords, coloured section pills and a tinted chorus"></a><h3>worship</h3><p>Clean and very legible for a music team. Turns dark on the phone view.</p></li>
+        <li><a href="examples/harbour-lights-zine.html"><img src="shots/sheet-zine.jpg" width="993" height="1404" loading="lazy" alt="Zine theme: a black title block with a pink offset, typewriter lyrics and chords on pink stickers"></a><h3>zine</h3><p>A photocopied folk zine. Fat caps, pink chord stickers, tape labels.</p></li>
+        <li><a href="examples/harbour-lights-minimal.html"><img src="shots/sheet-minimal.jpg" width="993" height="1404" loading="lazy" alt="Minimal theme: a light grotesk title, the key set large on the right, mono chords and hairlines"></a><h3>minimal</h3><p>A quiet Swiss sheet. Light title, mono chords, one vermilion mark.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="book-head">
+        <h2 id="book-title">A whole songbook, numbered and indexed</h2>
+        <p class="section-lede">List your songs in one small file. You get a cover, a contents page, one song per page with page numbers, and an index of titles and first lines.</p>
+      </div>
+      <ul class="covers">
+        <li><a href="examples/porch-songbook-campfire.html"><img src="shots/cover-campfire.jpg" width="993" height="1404" loading="lazy" alt="Songbook cover in the campfire theme: a doodled fire above the title Porch Songs"></a></li>
+        <li><a href="examples/porch-songbook-realbook.html"><img src="shots/cover-realbook.jpg" width="993" height="1404" loading="lazy" alt="Songbook cover in the realbook theme: a framed page with a hand-lettered title over a staff"></a></li>
+        <li><a href="examples/porch-songbook-worship.html"><img src="shots/cover-worship.jpg" width="993" height="1404" loading="lazy" alt="Songbook cover in the worship theme: a dark blue page with a soft light and a bold white title"></a></li>
+        <li><a href="examples/porch-songbook-zine.html"><img src="shots/cover-zine.jpg" width="993" height="1404" loading="lazy" alt="Songbook cover in the zine theme: a black title block, staples and song titles on paper strips"></a></li>
+        <li><a href="examples/porch-songbook-minimal.html"><img src="shots/cover-minimal.jpg" width="993" height="1404" loading="lazy" alt="Songbook cover in the minimal theme: a vermilion circle and a light title with a numbered song list"></a></li>
+      </ul>
+      <div class="spread">
+        <a href="examples/porch-songbook-minimal.html"><img src="shots/book-contents.jpg" width="993" height="1404" loading="lazy" alt="The contents page: seven songs with their page numbers"></a>
+        <a href="examples/porch-songbook-minimal.html"><img src="shots/book-index.jpg" width="993" height="1404" loading="lazy" alt="The index page: titles and first lines in alphabetical order, grouped by letter"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="play" aria-labelledby="play-title">
+    <div class="wrap play-grid">
+      <div class="play-copy">
+        <h2 id="play-title">Play from your phone</h2>
+        <p class="section-lede">One HTML file, no app. Put it on the music stand and play.</p>
+        <ul class="ticks">
+          <li>Transpose buttons on every song, spelled for the new key.</li>
+          <li>Auto-scroll with a speed you set. The screen stays awake.</li>
+          <li>Bigger or smaller text with one tap.</li>
+          <li>The worship theme turns into a dark screen for low light.</li>
+        </ul>
+        <p><a class="btn btn-quiet" href="examples/porch-songbook-web-campfire.html">Open the phone view</a></p>
+      </div>
+      <div class="phones">
+        <a class="phone" href="examples/porch-songbook-web-campfire.html"><img src="shots/web-campfire.jpg" width="780" height="1560" loading="lazy" alt="The phone view in the campfire theme: transpose buttons under the title and guitar diagrams above the song"></a>
+        <a class="phone" href="examples/porch-songbook-web-worship.html"><img src="shots/web-worship.jpg" width="780" height="1560" loading="lazy" alt="The phone view in the worship theme: a dark screen with the chorus in a tinted box"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install-grid">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre class="code"><code>/plugin marketplace add isatimur/songbook-md
+/plugin install songbook-md@songbook-md</code></pre>
+        </div>
+        <div>
+          <h3>Cursor, Codex and other agents</h3>
+          <p>With <a href="https://skills.sh">skills.sh</a>:</p>
+          <pre class="code"><code>npx skills add isatimur/songbook-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <p>Node 20 or newer. No install, no dependencies.</p>
+          <pre class="code"><code>npx github:isatimur/songbook-md render song.cho --theme campfire</code></pre>
+        </div>
+      </div>
+      <p class="ask">Then ask your agent: <q>Make a chord sheet for this song, in D with a capo on 2, and add guitar diagrams.</q></p>
+    </div>
+  </section>
+
+  <section id="examples" class="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Example songs</h2>
+      <p class="section-lede">Traditional songs in the public domain, and two new songs written for this project by fictional bands. Open any of them in any theme.</p>
+      <table class="ex-table">
+        <thead><tr><th scope="col">Song</th><th scope="col">Where it is from</th><th scope="col">Open in</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Amazing Grace</th><td>Hymn, John Newton, 1779</td><td class="links"><a href="examples/amazing-grace-campfire.html">campfire</a> <a href="examples/amazing-grace-realbook.html">realbook</a> <a href="examples/amazing-grace-worship.html">worship</a> <a href="examples/amazing-grace-zine.html">zine</a> <a href="examples/amazing-grace-minimal.html">minimal</a></td></tr>
+          <tr><th scope="row">Scarborough Fair</th><td>English ballad, as printed in 1891</td><td class="links"><a href="examples/scarborough-fair-campfire.html">campfire</a> <a href="examples/scarborough-fair-realbook.html">realbook</a> <a href="examples/scarborough-fair-worship.html">worship</a> <a href="examples/scarborough-fair-zine.html">zine</a> <a href="examples/scarborough-fair-minimal.html">minimal</a></td></tr>
+          <tr><th scope="row">Shenandoah</th><td>American river song, capo 2</td><td class="links"><a href="examples/shenandoah-campfire.html">campfire</a> <a href="examples/shenandoah-realbook.html">realbook</a> <a href="examples/shenandoah-worship.html">worship</a> <a href="examples/shenandoah-zine.html">zine</a> <a href="examples/shenandoah-minimal.html">minimal</a></td></tr>
+          <tr><th scope="row" lang="pt">Indo Eu, Indo Eu</th><td>Portuguese folk song, Beira</td><td class="links"><a href="examples/indo-eu-campfire.html">campfire</a> <a href="examples/indo-eu-realbook.html">realbook</a> <a href="examples/indo-eu-worship.html">worship</a> <a href="examples/indo-eu-zine.html">zine</a> <a href="examples/indo-eu-minimal.html">minimal</a></td></tr>
+          <tr><th scope="row" lang="es">Arroz con leche</th><td>Spanish children’s song, as song JSON</td><td class="links"><a href="examples/arroz-con-leche-campfire.html">campfire</a> <a href="examples/arroz-con-leche-realbook.html">realbook</a> <a href="examples/arroz-con-leche-worship.html">worship</a> <a href="examples/arroz-con-leche-zine.html">zine</a> <a href="examples/arroz-con-leche-minimal.html">minimal</a></td></tr>
+          <tr><th scope="row">Harbour Lights at Evening</th><td>New song, The Lantern Street Band (fictional)</td><td class="links"><a href="examples/harbour-lights-campfire.html">campfire</a> <a href="examples/harbour-lights-realbook.html">realbook</a> <a href="examples/harbour-lights-worship.html">worship</a> <a href="examples/harbour-lights-zine.html">zine</a> <a href="examples/harbour-lights-minimal.html">minimal</a></td></tr>
+          <tr><th scope="row">Blue Tram After Midnight</th><td>New jazz ballad, The Rua Nova Quartet (fictional)</td><td class="links"><a href="examples/blue-tram-campfire.html">campfire</a> <a href="examples/blue-tram-realbook.html">realbook</a> <a href="examples/blue-tram-worship.html">worship</a> <a href="examples/blue-tram-zine.html">zine</a> <a href="examples/blue-tram-minimal.html">minimal</a></td></tr>
+        </tbody>
+      </table>
+      <div class="langs">
+        <a href="examples/indo-eu-zine.html"><img src="shots/song-zine-pt.jpg" width="993" height="1404" loading="lazy" alt="Indo Eu, Indo Eu, a Portuguese folk song, in the zine theme with a verse and a chorus labelled Verso and Refrão"></a>
+        <a href="examples/arroz-con-leche-campfire.html"><img src="shots/song-campfire-es.jpg" width="993" height="1404" loading="lazy" alt="Arroz con leche, a Spanish children’s song, in the campfire theme with the sections Estrofa and Estribillo"></a>
+        <a href="examples/amazing-grace-worship.html"><img src="shots/hero-worship.jpg" width="993" height="1404" loading="lazy" alt="Amazing Grace in the worship theme with ukulele chord diagrams above four verses"></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="wordmark"><span class="mark" aria-hidden="true"></span>songbook-md</p>
+      <p>MIT licence. Example songs are public domain or written for this project. <a href="https://github.com/isatimur/songbook-md">Source on GitHub</a>.</p>
+    </div>
+    <nav aria-labelledby="more-title">
+      <h2 id="more-title">More agent skills</h2>
+      <ul>
+        <li><a href="https://github.com/isatimur/presentation-md">presentation-md</a> slide decks</li>
+        <li><a href="https://github.com/isatimur/menu-md">menu-md</a> menus</li>
+        <li><a href="https://github.com/isatimur/invoice-md">invoice-md</a> invoices</li>
+        <li><a href="https://github.com/isatimur/certificate-md">certificate-md</a> certificates</li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

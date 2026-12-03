@@ -1,0 +1,51 @@
+# An original song written for this project. The Lantern Street Band is
+# fictional. Free to use under the MIT licence, like the rest of the repository.
+{title: Harbour Lights at Evening}
+{artist: The Lantern Street Band}
+{key: G}
+{time: 4/4}
+{tempo: 104}
+{x_source: Original song for songbook-md · MIT licence}
+
+{start_of_verse: Intro}
+[G] [Cadd9] [Em7] [D]
+{end_of_verse}
+
+{start_of_tab: Intro riff}
+e|---------------|---------------|
+B|-----3-----3---|-----3-----3---|
+G|---0---0-----0-|---0---0-----0-|
+D|---------------|---------------|
+A|---------------|-2-------------|
+E|-3-------------|---------------|
+{end_of_tab}
+
+{start_of_verse: Verse 1}
+The [G]ferry hums a[Cadd9]cross the bay, the [Em7]gulls go quiet [D]one by one,
+[G]Somebody's whistling [Cadd9]down the quay a [Em7]tune that isn't [D]done.
+I [G]count the windows [Cadd9]lighting up a[Em7]long the water[D]side,
+And [C]every one's a [G/B]little home where [Am7]someone waits in[D]side.
+{end_of_verse}
+
+{start_of_chorus}
+So [G]leave a lamp on [D/F#]in the window,
+[Em7]leave the door a[Cadd9]jar,
+I'll [G]follow the harbour [D/F#]lights at evening
+[Cadd9]back to where you [D]are. [G]
+{end_of_chorus}
+
+{start_of_verse: Verse 2}
+The [G]nets are folded, [Cadd9]boots are dry, the [Em7]tide is turning [D]slow,
+Old [G]Marguerite has [Cadd9]closed the café and [Em7]counted what we [D]owe.
+The [G]radio says there's [Cadd9]rain by two, a [Em7]westerly on the [D]way,
+But [C]I have walked this [G/B]road in worse, and [Am7]I'll walk it every [D]day.
+{end_of_verse}
+
+{start_of_bridge}
+[Em]Forty years of [D]morning tides, [C]forty years of [G]rope,
+[Em]Every knot I [D]ever tied was [Am7]half of it for [Dsus4]hope. [D]
+{end_of_bridge}
+
+{chorus}
+
+{comment_box: Last time round: slow down and end on G}

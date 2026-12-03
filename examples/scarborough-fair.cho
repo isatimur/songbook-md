@@ -1,0 +1,43 @@
+# Public domain. Traditional English ballad, words as printed by Frank Kidson
+# in Traditional Tunes (1891). The chords are a plain arrangement written for
+# this example. This is not the 1966 Simon and Garfunkel arrangement.
+{title: Scarborough Fair}
+{composer: Traditional}
+{key: Am}
+{time: 3/4}
+{tempo: 92}
+{x_source: Public domain · words after Frank Kidson, Traditional Tunes, 1891}
+
+{start_of_verse: Intro}
+[Am] [G] [Am] [Am]
+{end_of_verse}
+
+{start_of_verse: Verse 1}
+[Am]Are you going to [G]Scarborough [Am]Fair?
+[C]Parsley, [Am]sage, rose[D]mary and [Am]thyme;
+Re[Am]member [C]me to one who lives [G]there,
+For [Am]once she was a [G]true lover of [Am]mine.
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+[Am]Tell her to make me a [G]cambric [Am]shirt,
+[C]Parsley, [Am]sage, rose[D]mary and [Am]thyme;
+With[Am]out any [C]seam or needle[G]work,
+And [Am]then she shall be a [G]true lover of [Am]mine.
+{end_of_verse}
+
+{start_of_verse: Verse 3}
+[Am]Tell her to wash it in [G]yonder dry [Am]well,
+[C]Parsley, [Am]sage, rose[D]mary and [Am]thyme;
+Where [Am]water ne'er [C]sprung nor drop of rain [G]fell,
+And [Am]then she shall be a [G]true lover of [Am]mine.
+{end_of_verse}
+
+{start_of_verse: Verse 4}
+[Am]Tell her to dry it on [G]yonder [Am]thorn,
+[C]Parsley, [Am]sage, rose[D]mary and [Am]thyme;
+Which [Am]never bore [C]blossom since Adam was [G]born,
+And [Am]then she shall be a [G]true lover of [Am]mine.
+{end_of_verse}
+
+{comment: Let the last chord ring}

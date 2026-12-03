@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Songbook social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: radial-gradient(700px 420px at 82% 40%, #1f3d30, transparent 70%), #0f1f19; color: #eef2ec; font-family: "Schibsted Grotesk", system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .name { font: 700 24px/1 "JetBrains Mono", ui-monospace, monospace; color: #e9b44c; }
+  h1 { font-family: "Young Serif", Georgia, serif; font-weight: 400; font-size: 64px; line-height: 1.55; letter-spacing: -.015em; }
+  h1 .c { position: relative; display: inline-block; }
+  h1 .c b { position: absolute; left: 0; bottom: 78%; font: 700 22px/1 "JetBrains Mono", monospace; color: #e9b44c; }
+  p { font-size: 26px; line-height: 1.35; color: #a7b8ae; max-width: 560px; }
+  .tags { font: 500 18px/1 "JetBrains Mono", monospace; display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { border: 2px solid #e9b44c; color: #e9b44c; padding: 8px 12px; border-radius: 999px; }
+  .sheet { position: absolute; width: 330px; border-radius: 2px; box-shadow: 0 3px 4px rgba(0,0,0,.3), 0 30px 60px rgba(0,0,0,.5); }
+  .s1 { right: 40px; top: 34px; transform: rotate(5deg); }
+  .s2 { right: 250px; top: 96px; transform: rotate(-4deg); }
+  .phone { position: absolute; right: 470px; bottom: -70px; width: 170px; border-radius: 20px; border: 6px solid #050807; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">songbook-md</div>
+    <h1><span class="c"><b>G</b>Chord</span> sheets and <span class="c"><b>Em7</b>songbooks</span></h1>
+    <p>Paste your lyrics and chords, get clean chord sheets and a songbook you can play from.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="sheet s1" src="../../site/shots/hero-realbook.jpg" alt="">
+  <img class="sheet s2" src="../../site/shots/sheet-campfire.jpg" alt="">
+  <img class="phone" src="../../site/shots/web-worship.jpg" alt="">
+</body>
+</html>

@@ -1,0 +1,24 @@
+# Domínio público. Canção tradicional portuguesa da Beira, autor desconhecido.
+# Os acordes são um arranjo simples escrito para este exemplo.
+{title: Indo Eu, Indo Eu}
+{subtitle: A caminho de Viseu}
+{composer: Tradicional da Beira}
+{key: D}
+{time: 2/4}
+{tempo: 120}
+{x_lang: pt}
+{x_source: Domínio público · canção tradicional portuguesa}
+
+{start_of_verse: Verso}
+[D]Indo eu, indo eu, a ca[A]minho de Vi[D]seu,
+[D]Encontrei o meu a[A]mor, ai Jesus, que lá vou [D]eu.
+{end_of_verse}
+
+{start_of_chorus: Refrão}
+[D]Ora zus, truz, truz, [A]ora zás, trás, [D]trás,
+[D]Ora chega, chega, [A]chega, ora arreda lá p'ra [D]trás.
+{end_of_chorus}
+
+{comment: Repete-se tudo três vezes, cada vez mais depressa.}
+
+{chorus: Refrão}

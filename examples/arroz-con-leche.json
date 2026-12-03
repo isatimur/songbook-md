@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/songbook-md/main/schema/songbook-md.schema.json",
+  "title": "Arroz con leche",
+  "subtitle": "Canción infantil",
+  "composer": "Tradicional",
+  "key": "C",
+  "time": "3/4",
+  "tempo": 116,
+  "lang": "es",
+  "source": "Dominio público · canción tradicional de España y América",
+  "sections": [
+    {
+      "type": "verse",
+      "label": "Estrofa",
+      "lines": [
+        "[C]Arroz con leche, me quiero ca[G]sar",
+        "con una seño[G7]rita de San Nico[C]lás,",
+        "que sepa co[C]ser, que sepa bor[G]dar,",
+        "que sepa abrir la [G7]puerta para ir a ju[C]gar."
+      ]
+    },
+    {
+      "type": "chorus",
+      "label": "Estribillo",
+      "lines": [
+        "[C]Con esta sí, con [F]esta [C]no,",
+        "con esta seño[G7]rita me caso [C]yo."
+      ]
+    },
+    { "type": "comment", "text": "En corro, de la mano. Se repite desde el principio." },
+    { "type": "chorus-ref", "label": "Estribillo" }
+  ]
+}

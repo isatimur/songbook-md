@@ -1,0 +1,40 @@
+# Public domain. Words: John Newton, Olney Hymns (1779). The last verse is the
+# older anonymous verse printed with the hymn from 1790 on. Tune: New Britain,
+# an American folk hymn tune first printed in 1829.
+{title: Amazing Grace}
+{lyricist: John Newton}
+{composer: New Britain (traditional)}
+{key: G}
+{time: 3/4}
+{tempo: 76}
+{x_source: Public domain · words from Olney Hymns, 1779}
+
+{start_of_verse: Verse 1}
+A[G]mazing grace, how [G7]sweet the [C]sound
+That [G]saved a wretch like [D]me.
+I [G]once was lost, but [G7]now am [C]found,
+Was [G]blind, but [Em]now [D]I [G]see.
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+'Twas [G]grace that taught my [G7]heart to [C]fear,
+And [G]grace my fears re[D]lieved;
+How [G]precious did [G7]that grace ap[C]pear
+The [G]hour I [Em]first [D]be[G]lieved.
+{end_of_verse}
+
+{start_of_verse: Verse 3}
+Through [G]many dangers, [G7]toils and [C]snares
+I [G]have already [D]come;
+'Tis [G]grace hath brought me [G7]safe thus [C]far,
+And [G]grace will [Em]lead [D]me [G]home.
+{end_of_verse}
+
+{start_of_verse: Verse 4}
+When [G]we've been there ten [G7]thousand [C]years,
+Bright [G]shining as the [D]sun,
+We've [G]no less days to [G7]sing God's [C]praise
+Than [G]when we'd [Em]first [D]be[G]gun.
+{end_of_verse}
+
+{comment_italic: Last verse: slow down and hold the final G}

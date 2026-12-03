@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indo Eu, Indo Eu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&amp;family=Patrick+Hand&amp;family=Caveat:wght@500;700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d6d6d0;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  background:var(--paper);color:var(--ink);font-family:var(--f-lyric);font-size:calc(var(--scale,1) * var(--size,11pt));line-height:1.28;
+  padding:var(--pad,15mm 15mm 11mm);box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 40px rgba(0,0,0,.16);overflow-wrap:anywhere}
+.head{flex:none;position:relative}
+.title{font-family:var(--f-title);font-weight:var(--title-weight,700);line-height:1.02}
+.byline,.subtitle{font-family:var(--f-meta,var(--f-lyric))}
+.meta{list-style:none;display:flex;flex-wrap:wrap;gap:.2em 1.1em;font-family:var(--f-meta,var(--f-lyric))}
+.meta .k{color:var(--muted)}
+.flow{flex:1 1 auto;min-height:0;overflow:hidden;column-gap:var(--gutter,9mm);column-fill:balance}
+.flow[data-cols="2"]{columns:2}
+.foot{flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:1.5em;font-family:var(--f-meta,var(--f-lyric));font-size:.74em;color:var(--muted);padding-top:3mm}
+.foot .folio{margin-inline-start:auto}
+.sec{break-inside:avoid;margin-bottom:var(--sec-gap,1em)}
+.sec-label{font-family:var(--f-label,var(--f-meta));break-after:avoid}
+.line{display:flex;flex-wrap:wrap;align-items:flex-end;padding-inline-start:1.1em}
+.line>.w:first-child{margin-inline-start:-1.1em}
+.line.plain{display:block;white-space:pre-wrap;padding-inline-start:1.1em;text-indent:-1.1em}
+.line.chords-only{padding-inline-start:0}
+.line.chords-only>.w:first-child{margin-inline-start:0}
+.w{display:inline-flex;align-items:flex-end;white-space:nowrap}
+.p{display:inline-flex;flex-direction:column}
+.ch{display:block;min-height:1.12em;line-height:1.12;padding-inline-end:.32em;white-space:nowrap;font-family:var(--f-chord);font-weight:var(--chord-weight,700);color:var(--chord);font-size:var(--chord-size,.9em);font-style:normal}
+.ch .q{font-size:var(--q-size,1em)}
+.ch.an{font-style:italic;font-weight:400;color:var(--muted)}
+.ly{white-space:pre}
+.ly:empty::before{content:"\200b"}
+.p.gap .ly::after{content:"-";color:var(--muted)}
+.line.chords-only .p{margin-inline-end:.7em}
+.line.chords-only .ch{min-height:0}
+.blank{height:.55em}
+.cmt{font-style:italic;color:var(--muted);margin:.15em 0}
+.cmt-box{font-style:normal;display:inline-block;border:1px solid currentColor;padding:.05em .45em}
+.cmt-unknown{font-style:normal}
+.tab{font-family:"Cousine","Courier New",ui-monospace,monospace;font-size:.78em;line-height:1.22;white-space:pre;overflow:hidden;color:var(--ink)}
+.sec-ref{font-family:var(--f-label,var(--f-meta))}
+.colb{break-after:column;height:0;margin:0}
+.diagrams{flex:none;display:flex;flex-wrap:wrap;gap:.35em 1em;margin:var(--dg-margin,.2em 0 1em)}
+.dg{display:flex;flex-direction:column;align-items:center;gap:.1em;color:var(--dg-ink,var(--ink))}
+.dg-name{font-family:var(--f-chord);font-weight:var(--chord-weight,700);font-size:.86em;color:var(--chord);white-space:nowrap}
+.dg svg{width:var(--dg-w,3.3em);height:auto;overflow:visible}
+.dg.uke svg{width:var(--dg-wu,2.5em)}
+.dg line{stroke:currentColor;stroke-width:.9}
+.dg line.nut{stroke-width:3}
+.dg .dot{fill:var(--dg-dot,currentColor)}
+.dg .open{fill:none;stroke:currentColor;stroke-width:1}
+.dg .mute{stroke:currentColor;stroke-width:1.2;fill:none}
+.dg .fr{font:600 8px/1 system-ui,sans-serif;fill:currentColor}
+.dg-none{display:grid;place-items:center;width:var(--dg-w,3.3em);aspect-ratio:72/67;border:1px dashed currentColor;border-radius:3px;text-align:center;color:var(--muted);padding:.15em}
+.dg-none span{font:500 .5em/1.15 system-ui,-apple-system,"Segoe UI",sans-serif}
+.dg.uke .dg-none{width:var(--dg-wu,2.5em)}
+.toc,.ix{list-style:none}
+.toc a,.ix a{color:inherit;text-decoration:none}
+.toc li{break-inside:avoid}
+.toc a{display:flex;align-items:baseline;gap:.5em}
+.toc .lead{flex:1 1 1em;border-bottom:1px dotted var(--muted);transform:translateY(-.25em);min-width:1em}
+.toc .n,.ix .n{font-variant-numeric:tabular-nums}
+.ix-group{break-inside:avoid-column}
+.ix li a{display:flex;gap:.6em;justify-content:space-between;align-items:baseline}
+.ix .ix-first{font-style:italic;color:var(--muted)}
+.ix-letter{break-after:avoid}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#22242a}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+.theme-campfire{--paper:#f6f7f2;--ink:#22303c;--muted:#56646e;--chord:#d6331f;--rule:#cfd8d4;
+  --f-title:"Caveat Brush","Patrick Hand","Segoe Print","Bradley Hand",cursive;--f-lyric:"Patrick Hand","Segoe Print","Bradley Hand","Noto Sans Hebrew","Noto Sans Arabic",cursive;
+  --f-chord:"Caveat","Segoe Print","Bradley Hand",cursive;--f-meta:"Caveat","Segoe Print",cursive;--f-label:"Caveat Brush","Segoe Print",cursive;
+  --size:12.6pt;--chord-size:1.16em;--title-weight:400;--pad:15mm 15mm 10mm 21mm;--gutter:10mm;--sec-gap:.95em;--dg-dot:#22303c;
+  background-image:radial-gradient(circle,#bcc8c3 .55px,transparent .8px);background-size:5mm 5mm;background-position:2.5mm 2.5mm}
+.theme-campfire.page:not(.webpage):not(.cover)::before{content:"";position:absolute;top:0;bottom:0;left:13mm;border-left:.35mm solid #9fc3e3;box-shadow:.9mm 0 0 #c9dcef}
+.theme-campfire .head{margin-bottom:4mm}
+.theme-campfire .title{display:inline;font-size:3.05em;line-height:1.15;background:linear-gradient(transparent 52%,#ffe36e 52%,#ffe36e 86%,transparent 86%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .14em;margin-inline-start:-.14em}
+.theme-campfire .subtitle{font-family:var(--f-meta);font-size:1.3em;margin-top:.2em}
+.theme-campfire .byline{font-family:var(--f-meta);font-size:1.35em;color:var(--muted);margin-top:.15em}
+.theme-campfire .meta{margin-top:.55em;font-size:1.12em;gap:.35em .55em}
+.theme-campfire .meta li{border:1.6px solid #22303c;border-radius:255px 18px 225px 18px/18px 225px 18px 255px;padding:0 .55em .05em}
+.theme-campfire .meta .k{color:#2c6a4d}
+.theme-campfire .ly{font-size:1em}
+.theme-campfire .sec-label{font-size:1.28em;color:#2c6a4d;margin-bottom:.05em}
+.theme-campfire .sec-label span{text-decoration:underline wavy #2c6a4d;text-decoration-thickness:1px;text-underline-offset:.22em}
+.theme-campfire .sec-chorus .sec-body{border-inline-start:2.4px solid #2c6a4d;border-radius:2px 14px 14px 2px/40% 60% 50% 50%;padding-inline-start:.8em;margin-inline-start:.1em}
+.theme-campfire .sec-bridge .sec-body{border-inline-start:2px dashed #2c6a4d;padding-inline-start:.8em}
+.theme-campfire .sec-ref{font-family:var(--f-label);font-size:1.28em;color:#2c6a4d}
+.theme-campfire .sec-ref span::before{content:"↻ ";color:#d6331f}
+.theme-campfire .cmt{font-family:var(--f-meta);font-size:1.18em;color:#2c6a4d;font-style:normal}
+.theme-campfire .cmt-box{border-radius:255px 18px 225px 18px/18px 225px 18px 255px;border-width:1.6px}
+.theme-campfire .tab{background:rgba(255,255,255,.7);padding:.3em .5em;border-radius:3px}
+.theme-campfire .diagrams{gap:.3em 1.1em}
+.theme-campfire .dg-name{font-size:1.05em}
+.theme-campfire .foot{font-family:var(--f-meta);font-size:.95em}
+.theme-campfire .folio{font-family:var(--f-label);font-size:1.3em;color:#d6331f}
+.theme-campfire.cover{align-items:center;text-align:center;justify-content:center;gap:6mm}
+.theme-campfire .cover-art{position:relative;width:64mm;height:56mm;flex:none}
+.theme-campfire .cover-art span{position:absolute;display:block}
+.theme-campfire .cover-art span:nth-child(-n+3){aspect-ratio:1;border-radius:50% 0 50% 50%;transform:rotate(-45deg);transform-origin:center}
+.theme-campfire .cover-art span:nth-child(1){width:27mm;left:18.5mm;bottom:15mm;background:#d6331f}
+.theme-campfire .cover-art span:nth-child(2){width:17mm;left:23.5mm;bottom:14mm;background:#f08a24}
+.theme-campfire .cover-art span:nth-child(3){width:8.5mm;left:27.75mm;bottom:14mm;background:#ffd23f}
+.theme-campfire .cover-art span:nth-child(4),.theme-campfire .cover-art span:nth-child(5){width:50mm;height:6.5mm;left:7mm;bottom:7mm;background:#6d4c33;border-radius:3.25mm;border:1.4px solid #22303c}
+.theme-campfire .cover-art span:nth-child(4){transform:rotate(14deg)}
+.theme-campfire .cover-art span:nth-child(5){transform:rotate(-14deg)}
+.theme-campfire .cover-kicker{font-family:var(--f-meta);font-size:1.6em;color:#2c6a4d;letter-spacing:.04em}
+.theme-campfire .cover-title{font-family:var(--f-title);font-weight:400;font-size:4.6em;line-height:1.08;display:inline;background:linear-gradient(transparent 55%,#ffe36e 55%,#ffe36e 88%,transparent 88%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .1em}
+.theme-campfire .cover-sub{font-family:var(--f-meta);font-size:1.6em;margin-top:.4em;color:var(--muted)}
+.theme-campfire .cover-songs{list-style:none;font-family:var(--f-meta);font-size:1.25em;columns:2;column-gap:12mm;text-align:start;max-width:150mm}
+.theme-campfire .cover-songs li::before{content:"♪ ";color:#d6331f}
+.theme-campfire .cover-foot{display:flex;gap:1em;justify-content:center;font-family:var(--f-meta);font-size:1.3em;color:var(--muted)}
+.theme-campfire .cover-count{color:#d6331f}
+.theme-campfire.contents .title,.theme-campfire.index .title{font-size:2.7em}
+.theme-campfire.contents .head,.theme-campfire.index .head{margin-bottom:7mm}
+.theme-campfire .toc li{font-size:1.2em;padding:.32em 0}
+.theme-campfire .toc .a{font-family:var(--f-meta);color:var(--muted);font-size:.95em}
+.theme-campfire .toc .n{font-family:var(--f-label);color:#d6331f;font-size:1.15em}
+.theme-campfire .toc .lead{border-bottom-color:#bcc8c3}
+.theme-campfire .ix-note{font-family:var(--f-meta);color:var(--muted);font-size:1.1em;margin-top:.3em}
+.theme-campfire .ix-letter{font-family:var(--f-label);font-weight:400;color:#d6331f;font-size:1.6em;line-height:1.1;margin-top:.2em}
+.theme-campfire .ix li{padding:.08em 0}
+.theme-campfire .ix .n{color:#2c6a4d}
+
+</style>
+</head>
+<body>
+<article class="page sheet theme-campfire" style="--w:210mm;--h:297mm" lang="pt">
+<header class="head">
+<h1 class="title" dir="auto">Indo Eu, Indo Eu</h1>
+<p class="subtitle" dir="auto">A caminho de Viseu</p><p class="byline" dir="auto"><span>Tradicional da Beira</span></p>
+<ul class="meta"><li><span class="k">Key</span> <span class="v">D</span></li><li><span class="k">Tempo</span> <span class="v">♩ = 120</span></li><li><span class="k">Time</span> <span class="v">2/4</span></li></ul>
+</header>
+
+<div class="flow" data-auto data-cols="1">
+<section class="sec sec-verse"><p class="sec-label" dir="auto"><span>Verso</span></p><div class="sec-body"><div class="line" dir="auto"><span class="w"><span class="p"><b class="ch" data-c="D"><span class="r">D</span></b><span class="ly">Indo </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">eu, </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">indo </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">eu, </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">a </span></span></span><span class="w"><span class="p mid"><b class="ch"></b><span class="ly">ca</span></span><span class="p"><b class="ch" data-c="A"><span class="r">A</span></b><span class="ly">minho </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">de </span></span></span><span class="w"><span class="p mid"><b class="ch"></b><span class="ly">Vi</span></span><span class="p"><b class="ch" data-c="D"><span class="r">D</span></b><span class="ly">seu,</span></span></span></div><div class="line" dir="auto"><span class="w"><span class="p"><b class="ch" data-c="D"><span class="r">D</span></b><span class="ly">Encontrei </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">o </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">meu </span></span></span><span class="w"><span class="p mid"><b class="ch"></b><span class="ly">a</span></span><span class="p"><b class="ch" data-c="A"><span class="r">A</span></b><span class="ly">mor, </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">ai </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">Jesus, </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">que </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">lá </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">vou </span></span></span><span class="w"><span class="p"><b class="ch" data-c="D"><span class="r">D</span></b><span class="ly">eu.</span></span></span></div></div></section>
+<section class="sec sec-chorus"><p class="sec-label" dir="auto"><span>Refrão</span></p><div class="sec-body"><div class="line" dir="auto"><span class="w"><span class="p"><b class="ch" data-c="D"><span class="r">D</span></b><span class="ly">Ora </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">zus, </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">truz, </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">truz, </span></span></span><span class="w"><span class="p"><b class="ch" data-c="A"><span class="r">A</span></b><span class="ly">ora </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">zás, </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">trás, </span></span></span><span class="w"><span class="p"><b class="ch" data-c="D"><span class="r">D</span></b><span class="ly">trás,</span></span></span></div><div class="line" dir="auto"><span class="w"><span class="p"><b class="ch" data-c="D"><span class="r">D</span></b><span class="ly">Ora </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">chega, </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">chega, </span></span></span><span class="w"><span class="p"><b class="ch" data-c="A"><span class="r">A</span></b><span class="ly">chega, </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">ora </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">arreda </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">lá </span></span></span><span class="w"><span class="p"><b class="ch"></b><span class="ly">p&#39;ra </span></span></span><span class="w"><span class="p"><b class="ch" data-c="D"><span class="r">D</span></b><span class="ly">trás.</span></span></span></div></div></section>
+<section class="sec sec-comment unlabelled"><div class="sec-body"><p class="cmt cmt-plain" dir="auto">Repete-se tudo três vezes, cada vez mais depressa.</p></div></section>
+<div class="sec sec-ref-wrap"><p class="sec-ref" dir="auto"><span>Refrão</span></p></div>
+</div>
+<footer class="foot"><span class="credit" dir="auto">Domínio público · canção tradicional portuguesa</span></footer>
+</article>
+<script>(function(){
+function over(f){return f.scrollHeight>f.clientHeight+1||f.scrollWidth>f.clientWidth+1;}
+// Line heights: growing the text must not make any line wrap onto a new row.
+function hs(f){return [].map.call(f.querySelectorAll('.line'),function(l){return l.offsetHeight;});}
+function gaps(){var ps=document.querySelectorAll('.p.mid');ps.forEach(function(p){p.classList.remove('gap');});
+var on=[];ps.forEach(function(p){var c=p.firstElementChild,l=p.lastElementChild;if(!c||!l)return;var pad=parseFloat(getComputedStyle(c).paddingInlineEnd)||0;if(c.getBoundingClientRect().width-pad>l.getBoundingClientRect().width+.5)on.push(p);});on.forEach(function(p){p.classList.add('gap');});}
+function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(pg){var f=pg.querySelector('.flow');var s=1;pg.style.setProperty('--scale','1');if(!f){pg.setAttribute('data-scale','1');return;}
+var auto=f.hasAttribute('data-auto');if(auto)f.setAttribute('data-cols','1');gaps();
+if(auto&&over(f))f.setAttribute('data-cols','2');
+if(auto){var cap=f.getAttribute('data-cols')==='2'?1.3:1.45;var h0=hs(f);while(s<cap){var n=Math.round((s+0.05)*100)/100;pg.style.setProperty('--scale',String(n));var h=hs(f);
+if(over(f)||h.some(function(x,i){return x>h0[i]*n*1.12+1;})){pg.style.setProperty('--scale',String(s));break;}s=n;}}
+while(over(f)&&s>0.6){s=Math.round((s-0.025)*1000)/1000;pg.style.setProperty('--scale',String(s));}
+pg.setAttribute('data-scale',String(s));if(over(f))bad++;});gaps();
+document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

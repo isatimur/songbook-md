@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Songbook",
+      "description": "Paste your lyrics and chords, get clean chord sheets and a songbook you can play from.",
+      "skills": ["songbook-md"]
+    }
+  ]
+}

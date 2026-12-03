@@ -1,0 +1,34 @@
+# An original song written for this project. The Rua Nova Quartet is
+# fictional. Free to use under the MIT licence, like the rest of the repository.
+{title: Blue Tram After Midnight}
+{artist: The Rua Nova Quartet}
+{key: F}
+{time: 4/4}
+{tempo: Slow ballad}
+{x_source: Original song for songbook-md · MIT licence}
+
+{start_of_verse: A}
+The [Fmaj7]last blue tram goes [Dm7]clanking down the [Gm7]hill, [C7]
+[Am7]Lamps along the [D7]river burning [Gm7]still. [C7]
+[Fmaj7]Every window [F7]shuttered, every [Bbmaj7]café chair stacked [Bbm6]high,
+[Am7]Only you and [D7]me and one blue [Gm7]tram [C7sus4]rattling [Fmaj7]by.
+{end_of_verse}
+
+{start_of_bridge: B}
+[Em7b5]Hold my ticket, [A7]hold my coat, [Dm7]hum the tune we [G7]know,
+[Gm7]Ride it to the [C7]end of the line and [F/A]walk back [Bb/C]slow.
+{end_of_bridge}
+
+{start_of_verse: A}
+The [Fmaj7]driver tips his [Dm7]cap and rings the [Gm7]bell, [C7]
+[Am7]Twice for every [D7]stop he knows too [Gm7]well. [C7]
+[Fmaj7]Leave the night be[F7]hind us on the [Bbmaj7]cobbles, wet and [Bbm6]shy,
+[Am7]Only you and [D7]me and one blue [Gm7]tram [C7sus4]rattling [Fmaj7]by.
+{end_of_verse}
+
+{start_of_verse: Turnaround}
+[Fmaj7] [Dm7] [Gm7] [C7]
+[Am7] [D7b9] [Gm7] [C7sus4]
+{end_of_verse}
+
+{comment: Brushes on the snare. Last A section: ritardando, end on F6/9}

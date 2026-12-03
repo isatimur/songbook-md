@@ -1,0 +1,32 @@
+# Public domain. Traditional American river song and sea shanty, sung from
+# the early 1800s. Chords are written as C shapes for a capo on fret 2, so the
+# song sounds in D.
+{title: Shenandoah}
+{subtitle: Across the wide Missouri}
+{composer: Traditional}
+{key: C}
+{capo: 2}
+{time: 4/4}
+{tempo: 66}
+{x_source: Public domain · traditional, 19th century}
+
+{start_of_verse: Verse 1}
+Oh [C]Shenandoah, [F]I long to [C]see you,
+[Am]Away, you [F]rolling [C]river.
+Oh [C]Shenandoah, I [F]long to [C]see you,
+A[Am]way, I'm [C/G]bound a[G]way, 'cross the [F]wide Mis[G]sou[C]ri.
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+Oh [C]Shenandoah, [F]I love your [C]daughter,
+[Am]Away, you [F]rolling [C]river.
+For [C]her I'd cross your [F]roaming [C]waters,
+A[Am]way, I'm [C/G]bound a[G]way, 'cross the [F]wide Mis[G]sou[C]ri.
+{end_of_verse}
+
+{start_of_verse: Verse 3}
+'Tis [C]seven long years since [F]last I [C]saw you,
+[Am]Away, you [F]rolling [C]river.
+'Tis [C]seven long years since [F]last I [C]saw you,
+A[Am]way, we're [C/G]bound a[G]way, 'cross the [F]wide Mis[G]sou[C]ri.
+{end_of_verse}

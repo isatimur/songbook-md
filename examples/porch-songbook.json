@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/songbook-md/main/schema/songbook-md.schema.json",
+  "title": "Porch Songs",
+  "subtitle": "Tunes for Thursday evenings on Fernhill Lane",
+  "editor": "Gathered by the Fernhill Lane Folk Circle",
+  "theme": "campfire",
+  "paper": "a4",
+  "diagrams": "guitar",
+  "songs": [
+    "amazing-grace.cho",
+    "scarborough-fair.cho",
+    "shenandoah.cho",
+    "indo-eu.cho",
+    "arroz-con-leche.json",
+    "harbour-lights.cho",
+    "blue-tram.cho"
+  ]
+}

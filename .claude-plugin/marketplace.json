@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "songbook-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Paste your lyrics and chords, get clean chord sheets and a songbook you can play from. Install via /plugin marketplace add isatimur/songbook-md or npx skills add isatimur/songbook-md.",
+  "plugins": [
+    {
+      "name": "songbook-md",
+      "source": "./",
+      "description": "songbook-md skill: ChordPro song → validate → theme previews → chord sheet, songbook or phone view, in any key.",
+      "homepage": "https://isatimur.github.io/songbook-md/",
+      "license": "MIT",
+      "keywords": ["chordpro", "chords", "songbook", "transpose", "agent-skill"]
+    }
+  ]
+}
